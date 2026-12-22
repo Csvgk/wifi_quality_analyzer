@@ -1,0 +1,16 @@
+mkdir wifi_quality_analyzer
+cd wifi_quality_analyzer
+mkdir data
+cp ~/Downloads/wifi_training.csv ~/Downloads/wifi_analysis.csv data/
+/opt/homebrew/bin/python3.14 -m venv .venv
+source .venv/bin/activate
+python --version
+python -m pip install pandas
+python -m pip list
+python -m pip freeze > requirements.txt
+python main.py
+git init -b main
+git add .
+git commit -m "done homework"
+git remote add origin https://github.com/Csvgk/wifi_quality_analyzer.git
+git push -u origin main
